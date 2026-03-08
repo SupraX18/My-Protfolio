@@ -227,19 +227,18 @@ main { margin-left: 68px; }
   font-family: 'Orbitron', sans-serif;
   font-size: clamp(2rem, 6vw, 4.2rem);
   font-weight: 400; letter-spacing: 4px;
+
   color: var(--primary);
-  text-shadow: 0 0 10px rgba(255, 140, 0, 0.8), 0 0 20px rgba(255, 140, 0, 0.6), 0 0 40px rgba(255, 140, 0, 0.4);
-  animation: glow-float 4s ease-in-out infinite;
+  text-shadow: none;
+  animation: just-float 4s ease-in-out infinite;
   text-transform: uppercase;
 }
-@keyframes glow-float {
+@keyframes just-float {
   0%, 100% {
     transform: translateY(0);
-    text-shadow: 0 0 10px rgba(255, 140, 0, 0.8), 0 0 20px rgba(255, 140, 0, 0.6), 0 0 40px rgba(255, 140, 0, 0.4);
   }
   50% { 
     transform: translateY(-8px);
-    text-shadow: 0 0 20px rgba(255, 140, 0, 1), 0 0 40px rgba(255, 140, 0, 0.8), 0 0 80px rgba(255, 140, 0, 0.6), 0 0 120px rgba(255, 140, 0, 0.2); 
   }
 }
 .hero-subtitle {
@@ -363,7 +362,7 @@ section { padding: 90px 60px; position: relative; }
 }
 .skill-track {
   height: 4px;
-  background: rgba(0, 0, 0, 0.2); backdrop-filter: blur(8px); border: 1px solid rgba(255, 140, 0, 0.2); 1px solid rgba(255,140,0,0.1);
+  background: rgba(0, 0, 0, 0.2); backdrop-filter: blur(8px); border: 1px solid rgba(255, 140, 0, 0.2);
   position: relative; overflow: visible;
 }
 .skill-fill {
