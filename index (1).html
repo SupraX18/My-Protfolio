@@ -8,16 +8,16 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
 :root {
-  --primary: #ffaa00;
-  --primary2: #ff3300;
+  --primary: #e65c00;
+  --primary2: #cc2900;
   --primary3: #ffaa00;
-  --cyan: #00f0ff;
+  --cyan: #0088aa;
   --cyan-dim: rgba(0, 240, 255, 0.2);
-  --pink: #ff0080;
+  --pink: #c70066;
   --primary-dim: rgba(255,140,0,0.12);
   --primary-faint: rgba(255,140,0,0.05);
-  --black: #000412;
-  --dark: #00081a;
+  --black: #f5f7fa;
+  --dark: #ffffff;
 }
 
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -25,30 +25,30 @@ html { scroll-behavior: smooth; }
 
 body {
   background: var(--black);
-  color: #e0faff;
+  color: #333333;
   font-family: 'Rajdhani', sans-serif;
   overflow-x: hidden;
 }
 
 ::-webkit-scrollbar { width: 3px; }
-::-webkit-scrollbar-track { background: #000412; }
-::-webkit-scrollbar-thumb { background: var(--primary); box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim); }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--primary); box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
 
 /* NEON TEXT */
 .neon-cyber {
   color: var(--cyan);
-  text-shadow: 0 0 5px var(--cyan), 0 0 15px var(--cyan);
+  text-shadow: none;
 }
 .neon-cyber-soft {
   color: var(--pink);
-  text-shadow: 0 0 3px var(--pink), 0 0 8px var(--pink);
+  text-shadow: none;
 }
 
 /* SIDEBAR */
 #sidebar {
   position: fixed; left: 0; top: 0;
   width: 68px; height: 100vh;
-  background: rgba(0,4,18,0.95);
+  background: rgba(255,255,255,0.85); backdrop-filter: blur(10px);
   border-right: 1px solid rgba(255,140,0,0.15);
   display: flex; flex-direction: column;
   align-items: center; justify-content: center;
@@ -67,7 +67,7 @@ body {
 }
 .nav-icon span {
   font-family: 'Share Tech Mono', monospace;
-  font-size: 8px; color: rgba(255, 140, 0, 0.5);
+  font-size: 8px; color: #e65c00;
   letter-spacing: 3px;
   transition: all 0.3s;
 }
@@ -84,7 +84,7 @@ body {
 #mobile-menu-btn {
   display: none;
   position: fixed; top: 16px; right: 16px;
-  z-index: 200; background: rgba(0,4,18,0.95);
+  z-index: 200; background: rgba(255,255,255,0.85); backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 140, 0, 0.5);
   padding: 9px; cursor: pointer;
   box-shadow: 0 0 14px rgba(255,140,0,0.2);
@@ -93,12 +93,12 @@ body {
   display: none;
   position: fixed; top: 0; right: -100%;
   width: 240px; height: 100vh;
-  background: rgba(0,6,22,0.98);
+  background: rgba(255,255,255,0.90); backdrop-filter: blur(10px);
   border-left: 1px solid rgba(255,140,0,0.2);
   z-index: 150; flex-direction: column;
   align-items: center; justify-content: center;
   gap: 22px; transition: right 0.45s cubic-bezier(0.77,0,0.175,1);
-  box-shadow: -4px 0 30px rgba(255,140,0,0.08);
+  box-shadow: -4px 0 30px rgba(0,0,0,0.08);
 }
 #mobile-nav.open { right: 0; }
 .mobile-nav-link {
@@ -216,13 +216,13 @@ main { margin-left: 68px; }
 }
 
 @keyframes glitch {
-  0% { text-shadow: 0.05em 0 0 var(--cyan), -0.025em -0.05em 0 var(--primary), 0.025em 0.05em 0 #fff; }
-  14% { text-shadow: 0.05em 0 0 var(--cyan), -0.025em -0.05em 0 var(--primary), 0.025em 0.05em 0 #fff; }
-  15% { text-shadow: -0.05em -0.025em 0 var(--cyan), 0.025em 0.025em 0 var(--primary), -0.05em -0.05em 0 #fff; }
-  49% { text-shadow: -0.05em -0.025em 0 var(--cyan), 0.025em 0.025em 0 var(--primary), -0.05em -0.05em 0 #fff; }
-  50% { text-shadow: 0.025em 0.05em 0 var(--cyan), 0.05em 0 0 var(--primary), 0 -0.05em 0 #fff; }
-  99% { text-shadow: 0.025em 0.05em 0 var(--cyan), 0.05em 0 0 var(--primary), 0 -0.05em 0 #fff; }
-  100% { text-shadow: -0.025em 0 0 var(--cyan), -0.025em -0.025em 0 var(--primary), -0.025em -0.05em 0 #fff; }
+  0% { text-shadow: none; }
+  14% { text-shadow: none; }
+  15% { text-shadow: none; }
+  49% { text-shadow: none; }
+  50% { text-shadow: none; }
+  99% { text-shadow: none; }
+  100% { text-shadow: none; }
 }
 .hero-name {
   animation: glitch 1s linear infinite;
@@ -231,7 +231,7 @@ main { margin-left: 68px; }
   font-size: clamp(2rem, 6vw, 4.2rem);
   font-weight: 400; letter-spacing: 4px;
   color: var(--primary);
-  text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary), 0 0 40px var(--primary2), 0 0 80px var(--primary);
+  text-shadow: none;
   animation: name-flicker 6s infinite;
   text-transform: uppercase;
 }
@@ -251,7 +251,7 @@ main { margin-left: 68px; }
 }
 .hero-bio {
   max-width: 540px; font-size: clamp(0.88rem, 1.4vw, 1rem);
-  color: rgba(0, 240, 255, 0.8); line-height: 1.85;
+  color: #444444; line-height: 1.85;
   font-weight: 300;
   border-left: 2px solid rgba(255, 140, 0, 0.5);
   padding-left: 18px; text-align: left;
@@ -267,7 +267,7 @@ main { margin-left: 68px; }
   text-decoration: none; text-transform: uppercase;
   cursor: pointer; position: relative; overflow: hidden;
   transition: all 0.35s;
-  box-shadow: 0 0 12px rgba(255,140,0,0.2), inset 0 0 12px rgba(255,140,0,0.03);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
 }
 .btn-green::after {
   content: ''; position: absolute;
@@ -302,7 +302,7 @@ main { margin-left: 68px; }
 
 .hero-contact {
   font-family: 'Share Tech Mono', monospace;
-  font-size: 11px; color: rgba(255, 140, 0, 0.5);
+  font-size: 11px; color: #e65c00;
   letter-spacing: 4px;
 }
 
@@ -321,7 +321,7 @@ section { padding: 90px 60px; position: relative; }
   font-size: clamp(1.5rem, 3.5vw, 2.6rem);
   letter-spacing: 3px; text-transform: uppercase;
   color: var(--primary);
-  text-shadow: 0 0 5px var(--primary), 0 0 15px var(--primary), 0 0 30px var(--primary);
+  text-shadow: none;
   margin-bottom: 56px; position: relative; display: inline-block;
 }
 .section-title::before {
@@ -336,7 +336,7 @@ section { padding: 90px 60px; position: relative; }
   position: absolute; bottom: -10px; left: 0;
   width: 50%; height: 1px;
   background: linear-gradient(90deg, var(--primary), transparent);
-  box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
 
 /* FADE IN */
@@ -355,7 +355,7 @@ section { padding: 90px 60px; position: relative; }
 .skill-name {
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 4px;
-  color: rgba(255, 0, 128, 0.9); text-transform: uppercase;
+  color: #333333; text-transform: uppercase;
 }
 .skill-pct {
   font-family: 'Share Tech Mono', monospace;
@@ -364,14 +364,13 @@ section { padding: 90px 60px; position: relative; }
 }
 .skill-track {
   height: 4px;
-  background: rgba(255,140,0,0.06);
-  border: 1px solid rgba(255,140,0,0.1);
+  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.1);
   position: relative; overflow: visible;
 }
 .skill-fill {
   height: 100%; width: 0%;
   background: linear-gradient(90deg, rgba(255, 140, 0, 0.6), var(--primary));
-  box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
   transition: width 1.6s cubic-bezier(0.19, 1, 0.22, 1);
   position: relative;
 }
@@ -380,7 +379,7 @@ section { padding: 90px 60px; position: relative; }
   position: absolute; right: -4px; top: -4px;
   width: 10px; height: 10px;
   border-radius: 50%; background: var(--primary);
-  box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
 
 /* PORTFOLIO */
@@ -390,8 +389,7 @@ section { padding: 90px 60px; position: relative; }
   gap: 24px;
 }
 .project-card {
-  background: rgba(255,140,0,0.02);
-  border: 1px solid rgba(255,140,0,0.12);
+  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.12);
   padding: 28px; position: relative;
   overflow: hidden; transition: all 0.4s;
   cursor: pointer;
@@ -444,7 +442,7 @@ section { padding: 90px 60px; position: relative; }
   padding: 2px 8px;
 }
 .project-desc {
-  font-size: 0.86rem; color: rgba(0, 240, 255, 0.7);
+  font-size: 0.86rem; color: #555555;
   line-height: 1.75; margin-bottom: 22px;
   font-weight: 300;
 }
@@ -462,7 +460,7 @@ section { padding: 90px 60px; position: relative; }
   display: block; margin: 0 auto;
   border: 1px solid rgba(255,140,0,0.25);
   box-shadow: 0 0 30px rgba(255,140,0,0.1), 0 0 80px rgba(255,140,0,0.04);
-  background: #000412;
+  background: transparent;
 }
 .game-stats { display: flex; gap: 50px; justify-content: center; margin-bottom: 24px; }
 .stat-label {
@@ -502,8 +500,7 @@ section { padding: 90px 60px; position: relative; }
 .edu-card {
   padding: 24px 28px 24px 46px;
   position: relative; margin-bottom: 20px;
-  background: rgba(255,140,0,0.02);
-  border: 1px solid rgba(255,140,0,0.08);
+  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.08);
   border-left: none; transition: all 0.4s;
 }
 .edu-card::before {
@@ -512,7 +509,7 @@ section { padding: 90px 60px; position: relative; }
   width: 12px; height: 12px; border-radius: 50%;
   background: var(--black);
   border: 2px solid var(--primary);
-  box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
   transition: all 0.3s;
 }
 .edu-card:hover {
@@ -521,7 +518,7 @@ section { padding: 90px 60px; position: relative; }
 }
 .edu-card:hover::before {
   background: var(--primary);
-  box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
 .edu-degree {
   font-family: 'Orbitron', sans-serif;
@@ -530,7 +527,7 @@ section { padding: 90px 60px; position: relative; }
   text-shadow: none;
 }
 .edu-school {
-  font-size: 0.92rem; color: rgba(255, 0, 128, 0.9);
+  font-size: 0.92rem; color: #333333;
   margin-bottom: 5px; font-weight: 300;
 }
 .edu-meta {
@@ -542,12 +539,11 @@ section { padding: 90px 60px; position: relative; }
 /* LANGUAGES */
 .lang-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
 .lang-card {
-  background: rgba(255,140,0,0.02);
-  border: 1px solid rgba(255,140,0,0.1);
+  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.1);
   padding: 28px; text-align: center; transition: all 0.3s;
 }
 .lang-card:hover {
-  border-color: rgba(255, 140, 0, 0.5);
+  border-color: #e65c00;
   box-shadow: 0 0 20px rgba(255,140,0,0.07);
 }
 .lang-circle { width: 90px; height: 90px; margin: 0 auto 14px; position: relative; }
@@ -570,7 +566,7 @@ section { padding: 90px 60px; position: relative; }
 .lang-name {
   font-family: 'Share Tech Mono', monospace;
   font-size: 10px; letter-spacing: 3px;
-  color: rgba(0, 240, 255, 0.8); text-transform: uppercase;
+  color: #444444; text-transform: uppercase;
 }
 
 /* CONTACT */
@@ -580,12 +576,11 @@ section { padding: 90px 60px; position: relative; }
 }
 .contact-card {
   display: flex; align-items: center; gap: 16px;
-  background: rgba(255,140,0,0.02);
-  border: 1px solid rgba(255,140,0,0.1);
+  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.1);
   padding: 18px 22px; transition: all 0.3s;
 }
 .contact-card:hover {
-  border-color: rgba(255, 140, 0, 0.5);
+  border-color: #e65c00;
   background: rgba(255,140,0,0.04);
 }
 .contact-card svg { stroke: rgba(255,140,0,0.6); flex-shrink: 0; }
@@ -593,14 +588,14 @@ section { padding: 90px 60px; position: relative; }
 .contact-text a, .contact-text span {
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 1px;
-  color: rgba(255, 0, 128, 0.8); text-decoration: none;
+  color: #555555; text-decoration: none;
   transition: color 0.3s;
 }
 .contact-text a:hover { color: var(--primary); }
 
 /* FOOTER */
 footer {
-  background: #000412; border-top: 1px solid rgba(255,140,0,0.1);
+  background: transparent; border-top: 1px solid rgba(255,140,0,0.1);
   padding: 48px 40px; text-align: center;
 }
 .social-row { display: flex; justify-content: center; gap: 24px; margin-bottom: 28px; flex-wrap: wrap; }
@@ -980,7 +975,7 @@ body::after {
   }
 
   function draw(){
-    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(255,255,255,0.3)'; ctx.fillRect(0, 0, W, H);
     
     for (let i = 0; i < particles.length; i++) {
         particles[i].update();
@@ -1111,7 +1106,7 @@ function tick(){
 }
 
 function draw(){
-  sctx.fillStyle='#000412'; sctx.fillRect(0,0,sc.width,sc.height);
+  sctx.fillStyle='#f0f4f8'; sctx.fillRect(0,0,sc.width,sc.height);
   // grid
   sctx.strokeStyle='rgba(255,140,0,0.04)'; sctx.lineWidth=0.5;
   for(let x=0;x<COLS;x++){sctx.beginPath();sctx.moveTo(x*CELL,0);sctx.lineTo(x*CELL,sc.height);sctx.stroke();}
