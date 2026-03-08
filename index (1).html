@@ -25,7 +25,7 @@ html { scroll-behavior: smooth; }
 
 body {
   background: var(--black);
-  color: #333333;
+  color: #1a1a1a;
   font-family: 'Rajdhani', sans-serif;
   overflow-x: hidden;
 }
@@ -84,8 +84,7 @@ body {
 #mobile-menu-btn {
   display: none;
   position: fixed; top: 16px; right: 16px;
-  z-index: 200; background: rgba(255,255,255,0.85); backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 140, 0, 0.5);
+  z-index: 200; background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.9); 1px solid rgba(255, 140, 0, 0.5);
   padding: 9px; cursor: pointer;
   box-shadow: 0 0 14px rgba(255,140,0,0.2);
 }
@@ -251,7 +250,7 @@ main { margin-left: 68px; }
 }
 .hero-bio {
   max-width: 540px; font-size: clamp(0.88rem, 1.4vw, 1rem);
-  color: #444444; line-height: 1.85;
+  color: #2c2c2c; line-height: 1.85;
   font-weight: 300;
   border-left: 2px solid rgba(255, 140, 0, 0.5);
   padding-left: 18px; text-align: left;
@@ -355,7 +354,7 @@ section { padding: 90px 60px; position: relative; }
 .skill-name {
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 4px;
-  color: #333333; text-transform: uppercase;
+  color: #1a1a1a; text-transform: uppercase;
 }
 .skill-pct {
   font-family: 'Share Tech Mono', monospace;
@@ -364,7 +363,7 @@ section { padding: 90px 60px; position: relative; }
 }
 .skill-track {
   height: 4px;
-  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.1);
+  background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.9); 1px solid rgba(255,140,0,0.1);
   position: relative; overflow: visible;
 }
 .skill-fill {
@@ -389,7 +388,7 @@ section { padding: 90px 60px; position: relative; }
   gap: 24px;
 }
 .project-card {
-  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.12);
+  background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.9); 1px solid rgba(255,140,0,0.12);
   padding: 28px; position: relative;
   overflow: hidden; transition: all 0.4s;
   cursor: pointer;
@@ -442,7 +441,7 @@ section { padding: 90px 60px; position: relative; }
   padding: 2px 8px;
 }
 .project-desc {
-  font-size: 0.86rem; color: #555555;
+  font-size: 0.86rem; color: #333333;
   line-height: 1.75; margin-bottom: 22px;
   font-weight: 300;
 }
@@ -500,7 +499,7 @@ section { padding: 90px 60px; position: relative; }
 .edu-card {
   padding: 24px 28px 24px 46px;
   position: relative; margin-bottom: 20px;
-  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.08);
+  background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.9); 1px solid rgba(255,140,0,0.08);
   border-left: none; transition: all 0.4s;
 }
 .edu-card::before {
@@ -527,7 +526,7 @@ section { padding: 90px 60px; position: relative; }
   text-shadow: none;
 }
 .edu-school {
-  font-size: 0.92rem; color: #333333;
+  font-size: 0.92rem; color: #1a1a1a;
   margin-bottom: 5px; font-weight: 300;
 }
 .edu-meta {
@@ -539,7 +538,7 @@ section { padding: 90px 60px; position: relative; }
 /* LANGUAGES */
 .lang-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
 .lang-card {
-  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.1);
+  background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.9); 1px solid rgba(255,140,0,0.1);
   padding: 28px; text-align: center; transition: all 0.3s;
 }
 .lang-card:hover {
@@ -566,7 +565,7 @@ section { padding: 90px 60px; position: relative; }
 .lang-name {
   font-family: 'Share Tech Mono', monospace;
   font-size: 10px; letter-spacing: 3px;
-  color: #444444; text-transform: uppercase;
+  color: #2c2c2c; text-transform: uppercase;
 }
 
 /* CONTACT */
@@ -576,7 +575,7 @@ section { padding: 90px 60px; position: relative; }
 }
 .contact-card {
   display: flex; align-items: center; gap: 16px;
-  background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(8px); border: 1px solid rgba(255,140,0,0.1);
+  background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.9); 1px solid rgba(255,140,0,0.1);
   padding: 18px 22px; transition: all 0.3s;
 }
 .contact-card:hover {
@@ -588,7 +587,7 @@ section { padding: 90px 60px; position: relative; }
 .contact-text a, .contact-text span {
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 1px;
-  color: #555555; text-decoration: none;
+  color: #333333; text-decoration: none;
   transition: color 0.3s;
 }
 .contact-text a:hover { color: var(--primary); }
@@ -960,7 +959,7 @@ body::after {
     draw() {
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-      ctx.fillStyle = Math.random() > 0.8 ? '#00f0ff' : '#ff8c00';
+      ctx.fillStyle = Math.random() > 0.8 ? 'rgba(0, 136, 170, 0.3)' : 'rgba(230, 92, 0, 0.3)';
       ctx.fill();
     }
   }
@@ -975,7 +974,7 @@ body::after {
   }
 
   function draw(){
-    ctx.fillStyle = 'rgba(255,255,255,0.3)'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#e2e8f0'; ctx.fillRect(0, 0, W, H);
     
     for (let i = 0; i < particles.length; i++) {
         particles[i].update();
@@ -1106,7 +1105,7 @@ function tick(){
 }
 
 function draw(){
-  sctx.fillStyle='#f0f4f8'; sctx.fillRect(0,0,sc.width,sc.height);
+  sctx.fillStyle='#cbd5e1'; sctx.fillRect(0,0,sc.width,sc.height);
   // grid
   sctx.strokeStyle='rgba(255,140,0,0.04)'; sctx.lineWidth=0.5;
   for(let x=0;x<COLS;x++){sctx.beginPath();sctx.moveTo(x*CELL,0);sctx.lineTo(x*CELL,sc.height);sctx.stroke();}
