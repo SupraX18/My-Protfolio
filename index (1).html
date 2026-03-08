@@ -8,11 +8,12 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
 :root {
-  --primary: #ff8c00;
-  --primary2: #ff6600;
+  --primary: #ffaa00;
+  --primary2: #ff3300;
   --primary3: #ffaa00;
   --cyan: #00f0ff;
   --cyan-dim: rgba(0, 240, 255, 0.2);
+  --pink: #ff0080;
   --primary-dim: rgba(255,140,0,0.12);
   --primary-faint: rgba(255,140,0,0.05);
   --black: #000412;
@@ -24,7 +25,7 @@ html { scroll-behavior: smooth; }
 
 body {
   background: var(--black);
-  color: #b0ffb0;
+  color: #e0faff;
   font-family: 'Rajdhani', sans-serif;
   overflow-x: hidden;
 }
@@ -34,13 +35,13 @@ body {
 ::-webkit-scrollbar-thumb { background: var(--primary); box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim); }
 
 /* NEON TEXT */
-.neon-green {
-  color: var(--primary);
-  text-shadow: none;
+.neon-cyber {
+  color: var(--cyan);
+  text-shadow: 0 0 5px var(--cyan), 0 0 15px var(--cyan);
 }
-.neon-green-soft {
-  color: var(--primary);
-  text-shadow: none;
+.neon-cyber-soft {
+  color: var(--pink);
+  text-shadow: 0 0 3px var(--pink), 0 0 8px var(--pink);
 }
 
 /* SIDEBAR */
@@ -66,7 +67,7 @@ body {
 }
 .nav-icon span {
   font-family: 'Share Tech Mono', monospace;
-  font-size: 8px; color: rgba(255,140,0,0.3);
+  font-size: 8px; color: rgba(255, 140, 0, 0.5);
   letter-spacing: 3px;
   transition: all 0.3s;
 }
@@ -84,7 +85,7 @@ body {
   display: none;
   position: fixed; top: 16px; right: 16px;
   z-index: 200; background: rgba(0,4,18,0.95);
-  border: 1px solid rgba(255,140,0,0.3);
+  border: 1px solid rgba(255, 140, 0, 0.5);
   padding: 9px; cursor: pointer;
   box-shadow: 0 0 14px rgba(255,140,0,0.2);
 }
@@ -178,7 +179,7 @@ main { margin-left: 68px; }
   content: '';
   position: absolute; inset: 0;
   border-radius: 50%;
-  background: conic-gradient(transparent 70%, rgba(255,140,0,0.4) 100%);
+  background: conic-gradient(transparent 70%, rgba(255, 140, 0, 0.6) 100%);
   animation: spin-ring 3s linear infinite;
 }
 .avatar-inner {
@@ -192,15 +193,15 @@ main { margin-left: 68px; }
   border-radius: 50%; object-fit: cover;
   z-index: 2;
   box-shadow:
-    0 0 0 2px rgba(255,140,0,0.4),
-    0 0 25px rgba(255,140,0,0.3),
+    0 0 0 2px rgba(255, 140, 0, 0.6),
+    0 0 25px rgba(255, 140, 0, 0.5),
     0 0 60px rgba(255,140,0,0.1);
   transition: box-shadow 0.4s;
 }
 .avatar-wrapper:hover .avatar-img {
   box-shadow:
     0 0 0 2px var(--primary),
-    0 0 40px rgba(255,140,0,0.5),
+    0 0 40px rgba(255, 140, 0, 0.8),
     0 0 80px rgba(255,140,0,0.2);
 }
 
@@ -208,7 +209,7 @@ main { margin-left: 68px; }
 .hero-tag {
   font-family: 'Share Tech Mono', monospace;
   font-size: 11px; letter-spacing: 3px;
-  color: rgba(255,140,0,0.5); text-transform: uppercase;
+  color: rgba(255, 140, 0, 0.8); text-transform: uppercase;
   border: 1px solid rgba(255,140,0,0.15);
   padding: 5px 16px;
   background: rgba(255,140,0,0.03);
@@ -250,9 +251,9 @@ main { margin-left: 68px; }
 }
 .hero-bio {
   max-width: 540px; font-size: clamp(0.88rem, 1.4vw, 1rem);
-  color: rgba(176,255,176,0.65); line-height: 1.85;
+  color: rgba(0, 240, 255, 0.8); line-height: 1.85;
   font-weight: 300;
-  border-left: 2px solid rgba(255,140,0,0.3);
+  border-left: 2px solid rgba(255, 140, 0, 0.5);
   padding-left: 18px; text-align: left;
 }
 
@@ -277,13 +278,13 @@ main { margin-left: 68px; }
 .btn-green:hover::after { left: 150%; }
 .btn-green:hover {
   background: rgba(255,140,0,0.08);
-  box-shadow: 0 0 25px rgba(255,140,0,0.4), 0 0 50px rgba(255,140,0,0.1);
+  box-shadow: 0 0 25px rgba(255, 140, 0, 0.6), 0 0 50px rgba(255,140,0,0.1);
   text-shadow: none;
 }
 
 .btn-outline {
   padding: 13px 38px; background: transparent;
-  border: 1px solid rgba(255,140,0,0.4);
+  border: 1px solid rgba(255, 140, 0, 0.6);
   color: rgba(255,140,0,0.7);
   font-family: 'Orbitron', sans-serif;
   font-size: 11px; letter-spacing: 3px;
@@ -301,15 +302,15 @@ main { margin-left: 68px; }
 
 .hero-contact {
   font-family: 'Share Tech Mono', monospace;
-  font-size: 11px; color: rgba(255,140,0,0.3);
+  font-size: 11px; color: rgba(255, 140, 0, 0.5);
   letter-spacing: 4px;
 }
 
 /* NEON DIVIDER */
 .neon-divider {
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255,140,0,0.4), rgba(255,140,0,0.6), rgba(255,140,0,0.4), transparent);
-  box-shadow: 0 0 8px rgba(255,140,0,0.3);
+  background: linear-gradient(90deg, transparent, rgba(255, 140, 0, 0.6), rgba(255,140,0,0.6), rgba(255, 140, 0, 0.6), transparent);
+  box-shadow: 0 0 8px rgba(255, 140, 0, 0.5);
 }
 
 /* SECTIONS */
@@ -354,7 +355,7 @@ section { padding: 90px 60px; position: relative; }
 .skill-name {
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 4px;
-  color: rgba(176,255,176,0.8); text-transform: uppercase;
+  color: rgba(255, 0, 128, 0.9); text-transform: uppercase;
 }
 .skill-pct {
   font-family: 'Share Tech Mono', monospace;
@@ -369,7 +370,7 @@ section { padding: 90px 60px; position: relative; }
 }
 .skill-fill {
   height: 100%; width: 0%;
-  background: linear-gradient(90deg, rgba(255,140,0,0.4), var(--primary));
+  background: linear-gradient(90deg, rgba(255, 140, 0, 0.6), var(--primary));
   box-shadow: 0 0 10px var(--primary), 0 0 30px var(--primary), inset 0 0 10px var(--primary-dim);
   transition: width 1.6s cubic-bezier(0.19, 1, 0.22, 1);
   position: relative;
@@ -406,8 +407,8 @@ section { padding: 90px 60px; position: relative; }
   content: '';
   position: absolute; bottom: 0; right: 0;
   width: 40px; height: 40px;
-  border-bottom: 1px solid rgba(255,140,0,0.3);
-  border-right: 1px solid rgba(255,140,0,0.3);
+  border-bottom: 1px solid rgba(255, 140, 0, 0.5);
+  border-right: 1px solid rgba(255, 140, 0, 0.5);
   transition: all 0.4s;
 }
 .project-card:hover::before { opacity: 1; }
@@ -438,12 +439,12 @@ section { padding: 90px 60px; position: relative; }
 .project-tag {
   font-family: 'Share Tech Mono', monospace;
   font-size: 9px; letter-spacing: 3px;
-  color: rgba(255,140,0,0.5); text-transform: uppercase;
+  color: rgba(255, 140, 0, 0.8); text-transform: uppercase;
   border: 1px solid rgba(255,140,0,0.15);
   padding: 2px 8px;
 }
 .project-desc {
-  font-size: 0.86rem; color: rgba(176,255,176,0.5);
+  font-size: 0.86rem; color: rgba(0, 240, 255, 0.7);
   line-height: 1.75; margin-bottom: 22px;
   font-weight: 300;
 }
@@ -478,7 +479,7 @@ section { padding: 90px 60px; position: relative; }
 .game-controls { display: flex; gap: 12px; justify-content: center; margin-top: 20px; flex-wrap: wrap; }
 .game-btn {
   padding: 9px 26px; background: transparent;
-  border: 1px solid rgba(255,140,0,0.3);
+  border: 1px solid rgba(255, 140, 0, 0.5);
   color: rgba(255,140,0,0.7);
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 3px;
@@ -496,7 +497,7 @@ section { padding: 90px 60px; position: relative; }
   content: ''; position: absolute;
   left: 14px; top: 0; bottom: 0; width: 1px;
   background: linear-gradient(180deg, var(--primary), rgba(255,140,0,0.1));
-  box-shadow: 0 0 8px rgba(255,140,0,0.3);
+  box-shadow: 0 0 8px rgba(255, 140, 0, 0.5);
 }
 .edu-card {
   padding: 24px 28px 24px 46px;
@@ -529,13 +530,13 @@ section { padding: 90px 60px; position: relative; }
   text-shadow: none;
 }
 .edu-school {
-  font-size: 0.92rem; color: rgba(176,255,176,0.75);
+  font-size: 0.92rem; color: rgba(255, 0, 128, 0.9);
   margin-bottom: 5px; font-weight: 300;
 }
 .edu-meta {
   font-family: 'Share Tech Mono', monospace;
   font-size: 10px; letter-spacing: 4px;
-  color: rgba(255,140,0,0.4); text-transform: uppercase;
+  color: rgba(255, 140, 0, 0.6); text-transform: uppercase;
 }
 
 /* LANGUAGES */
@@ -546,7 +547,7 @@ section { padding: 90px 60px; position: relative; }
   padding: 28px; text-align: center; transition: all 0.3s;
 }
 .lang-card:hover {
-  border-color: rgba(255,140,0,0.3);
+  border-color: rgba(255, 140, 0, 0.5);
   box-shadow: 0 0 20px rgba(255,140,0,0.07);
 }
 .lang-circle { width: 90px; height: 90px; margin: 0 auto 14px; position: relative; }
@@ -569,7 +570,7 @@ section { padding: 90px 60px; position: relative; }
 .lang-name {
   font-family: 'Share Tech Mono', monospace;
   font-size: 10px; letter-spacing: 3px;
-  color: rgba(176,255,176,0.6); text-transform: uppercase;
+  color: rgba(0, 240, 255, 0.8); text-transform: uppercase;
 }
 
 /* CONTACT */
@@ -584,7 +585,7 @@ section { padding: 90px 60px; position: relative; }
   padding: 18px 22px; transition: all 0.3s;
 }
 .contact-card:hover {
-  border-color: rgba(255,140,0,0.3);
+  border-color: rgba(255, 140, 0, 0.5);
   background: rgba(255,140,0,0.04);
 }
 .contact-card svg { stroke: rgba(255,140,0,0.6); flex-shrink: 0; }
@@ -592,7 +593,7 @@ section { padding: 90px 60px; position: relative; }
 .contact-text a, .contact-text span {
   font-family: 'Share Tech Mono', monospace;
   font-size: 12px; letter-spacing: 1px;
-  color: rgba(176,255,176,0.7); text-decoration: none;
+  color: rgba(255, 0, 128, 0.8); text-decoration: none;
   transition: color 0.3s;
 }
 .contact-text a:hover { color: var(--primary); }
@@ -609,7 +610,7 @@ footer {
   border: 1px solid rgba(255,140,0,0.15); transition: all 0.35s;
   text-decoration: none; background: rgba(255,140,0,0.02);
 }
-.soc-icon svg { width: 20px; height: 20px; fill: rgba(255,140,0,0.5); transition: all 0.3s; }
+.soc-icon svg { width: 20px; height: 20px; fill: rgba(255, 140, 0, 0.8); transition: all 0.3s; }
 .soc-icon:hover {
   border-color: var(--primary);
   background: rgba(255,140,0,0.07);
@@ -851,7 +852,7 @@ body::after {
 <!-- LANGUAGES -->
 <section id="languages">
   <h2 class="section-title fade-in" data-text="Languages">Languages</h2>
-  <p class="fade-in" style="color:rgba(176,255,176,0.4);font-size:0.9rem;font-weight:300;margin-bottom:36px;letter-spacing:1px;">The languages I speak and my proficiency level in each</p>
+  <p class="fade-in" style="color:rgba(0, 240, 255, 0.6);font-size:0.9rem;font-weight:300;margin-bottom:36px;letter-spacing:1px;">The languages I speak and my proficiency level in each</p>
   <div class="lang-grid">
     <div class="lang-card fade-in">
       <div class="lang-circle">
